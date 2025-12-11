@@ -22,7 +22,7 @@ All displayed currencies are in INR.
 
  - On any given day, the company's value is just as likely to increase as it is to decrease.
  
-![1 pic](TATAPOWER-Stock-Analysis-MSExcel-main/ss/1.png)
+![1 pic](1.png)
 
  - April always had the highest Average Closing Value.
  
