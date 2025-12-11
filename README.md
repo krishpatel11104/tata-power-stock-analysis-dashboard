@@ -26,16 +26,16 @@ All displayed currencies are in INR.
 
  - April always had the highest Average Closing Value.
  
- ![2 pic](TATAPOWER-Stock-Analysis-MSExcel-main/ss/2.png)
+ ![2 pic](2.png)
  
   - There is a very poor linear relationship between the daily High and Low values. With an R-squared value very far to 1, their stock prices were slightly lower during 2021-22 as we see.
 
-![3 pic](TATAPOWER-Stock-Analysis-MSExcel-main/ss/3.png)
+![3 pic](3.png)
 
  - The highest units of the stock traded in the month of October 20221.
 
-![4 pic](TATAPOWER-Stock-Analysis-MSExcel-main/ss/4.png)
+![4 pic](4.png)
 
  - As we can see, trading frequency and values are in an almost proportional relationship. It is a stable stock for a long time.
 
-![5 pic](TATAPOWER-Stock-Analysis-MSExcel-main/ss/5.png)
+![5 pic](5.png)
